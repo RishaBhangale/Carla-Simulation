@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Trained Models
+models/
+*.model/
+*.keras
+*.h5
+*.weights.h5
+
+# Training Logs
+logs/
+*.log
+
+# TensorBoard
+events.out.tfevents.*
+
+# Episode Statistics
+episode_stats/
+*.csv
+*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# CARLA
+carla/
+
+# Images and Videos
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.avi
+*.gif
+
+# Temporary files
+*.tmp
+*.bak
+*.backup

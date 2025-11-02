@@ -1,0 +1,16 @@
+# Core dependencies for Carla RL Agent
+numpy>=1.19.0
+opencv-python>=4.5.0
+
+# Deep Learning
+tensorflow>=2.8.0
+keras>=2.8.0
+
+# Progress bars
+tqdm>=4.60.0
+
+# Utilities
+Pillow>=8.0.0
+
+# Optional but recommended
+matplotlib>=3.3.0
